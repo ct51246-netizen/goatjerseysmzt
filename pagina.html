@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+
+   <style>
+   body {
+            background-image: url('estadio.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;}
+        
+.centered-image {
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            width: 15%;}
+.customtittle {
+            font-family: 'Courier New', sans-serif; 
+            color: #b2c0c0; 
+            text-align: center;}
+       .button-container {
+            text-align: center;}
+button {
+            padding: 10px 20px; /* Espacio interno */
+            margin: 5px; /* Espacio entre botones */
+            font-size: 16px; /* Tamaño de la letra */
+            font-family: 'Courier', sans-serif; /* Tipo de letra */
+            background-color: #18acd1; /* Color de fondo verde */
+            color: white; /* Color del texto */
+            border: none; /* Sin borde */
+            border-radius: 5px; /* Bordes redondeados */
+            cursor: pointer; /* Cambia el cursor a mano */
+            box-shadow: 0 10px 10px rgb(255, 253, 253); /* Sombra suave */
+            transition: background-color 20s; /* Transición suave */
+            font-weight: bold; /* Negritas */
+        }
+        button:hover {
+            background-color: #45a049; /* Color al pasar el ratón */
+            transform: scale(1.05); /* Aumenta ligeramente el tamaño */
+            box-shadow: 0 10px 20px rgb(255, 255, 255); /* Sombra más intensa al hover */}
+         .moving-paragraph, .moving-tittle{
+            font-family: 'Courier New', sans-serif;
+            font-size: 50px;
+            color: #000000;
+            text-align: center;
+            animation: slide 5s infinite; /* Animación de 5 segundos, infinita */ }
+        @keyframes slide {
+            0% { transform: translateX(-10%); } /* Comienza fuera de la pantalla a la izquierda */
+            50% { transform: translateX(10%); } /* Se mueve a la derecha */
+            100% { transform: translateX(-10%); } /* Regresa a la izquierda */
+        } 
+        .moving-title {
+            font-family: 'Courier', sans-serif; /* Mantiene el formato inicial */
+            color: #00ffff; /* Mantiene el color rojo */
+            text-align: center;
+            animation: slide 5s infinite; /* Aplica el movimiento del párrafo */ 
+            font-size: 50px   </style>
+      
+     
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goat Jersey´s</title>
+    
+</head>
+<body>
+    <section id="hero"></section>
+<img src="./LOGO GOAT.PNG" alt="Foto de perfil" class="centered-image"  srcset="">
+<h1 class="custom-title moving-title"> GOAT Jersey´s</h1>
+<p class="moving-paragraph"><strong> El Estilo de los Campeones</strong></p> 
+
+<div class="button-container"> <button onclick="window.location.href='https://wa.me/qr/6CFRWWOQDIAAG1'">WhatsApp📱</button>
+<button onclick="window.location.href='https://www.instagram.com/goat_jerseysmzt/'">Instagram📸</button>
+<button onclick="window.location.href='https://maps.app.goo.gl/2VMvTY5UPw7NZpTPA'">Mazatlan, Sin.🗺️</button>
+<button onclick="window.location.href='http://127.0.0.1:5500/pedidos.html'">Clientes</button> 
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link</title>
+    <p class="moving-paragraph"><strong> ¡Haz tu Pedido!</strong></p> 
+</body>
+</html>
